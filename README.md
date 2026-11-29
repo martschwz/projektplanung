@@ -9,7 +9,7 @@ Persönliche Projekte (Familie, Haus, Freizeit, Wald, Imkerei, Bauernhof …) an
 - **Zeiterfassung** am Handy und am PC (Datum, Stunden, Bereich, Projekt, Beschreibung)
 - **Eigene Bereiche**, Export und Import der Daten
 
-Im Ordner [`gebet/`](gebet/README.md) liegt außerdem das **Gebetsbuch**, eine eigene kleine App, die dasselbe Supabase-Projekt nutzt.
+Das **Gebetsbuch** nutzt dasselbe Supabase-Projekt und liegt im eigenen Repository [`gebet`](https://github.com/martschwz/gebet).
 
 Die App ist eine einzelne Webseite (HTML/JavaScript ohne Build-Schritt). Sie läuft auf **GitHub Pages**, die Daten liegen in **Supabase** (kostenloser Tarif reicht). Am Handy lässt sie sich wie eine App auf den Startbildschirm legen.
 
