@@ -1,0 +1,22 @@
+{
+  "name": "Gebetsbuch",
+  "short_name": "Gebetsbuch",
+  "description": "Persönliches Gebetsbuch: Anliegen, Gebete, Bibelverse und Gedanken.",
+  "id": "./",
+  "lang": "de",
+  "start_url": "./#heute",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F5F1E8",
+  "theme_color": "#5A4A82",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Neues Gebetsanliegen", "short_name": "Anliegen", "url": "./#neu-anliegen", "icons": [{ "src": "icons/icon-192.png", "sizes": "192x192" }] },
+    { "name": "Bibelvers festhalten", "short_name": "Vers", "url": "./#neu-vers" },
+    { "name": "Gedanke notieren", "short_name": "Gedanke", "url": "./#neu-gedanke" }
+  ]
+}
